@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destin Digital | Premium Website Design</title>
+<meta name="description" content="Destin Digital creates premium, modern websites for ambitious businesses.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050914;--panel:#0b1426;--blue:#1677ff;--light:#55b7ff;--white:#f4f8ff;--muted:#94a3b8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:Inter,sans-serif;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 8%;border-bottom:1px solid #ffffff12;position:sticky;top:0;z-index:10;background:#050914ef;backdrop-filter:blur(16px)}
+.logo{font-size:23px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--blue)}
+.nav-links{display:flex;gap:30px;align-items:center}.nav-links a{color:#b7c4d8;font-size:13px;transition:.3s}.nav-links a:hover{color:var(--light)}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 25px;border-radius:10px;font-weight:700;font-size:13px;background:linear-gradient(145deg,#51b5ff,#1265ed 60%,#0844bd);border:1px solid #8bcfff70;box-shadow:0 7px 0 #07317e,0 14px 32px #0879ff45,inset 0 1px 2px #ffffff80;transition:.2s;color:white;cursor:pointer}
+.btn:hover{transform:translateY(-4px);box-shadow:0 11px 0 #07317e,0 22px 40px #0879ff65,inset 0 1px 2px #ffffff90}
+.btn:active{transform:translateY(5px);box-shadow:0 2px 0 #07317e,0 6px 15px #0879ff40}
+.btn-outline{background:linear-gradient(145deg,#182c49,#0b1426);border:1px solid #42618d;box-shadow:0 6px 0 #030710,0 12px 25px #0008,inset 0 1px 1px #ffffff30}
+.hero{min-height:700px;padding:130px 8% 110px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:650px;height:650px;background:#096dff30;filter:blur(130px);border-radius:50%;right:-100px;top:30px}
+.hero-content{max-width:780px;position:relative;z-index:1}
+.eyebrow{color:#62baff;text-transform:uppercase;font-size:11px;letter-spacing:4px;font-weight:800;margin-bottom:25px}
+.hero h1{font-size:clamp(44px,7vw,83px);line-height:1.06;letter-spacing:-5px;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,#fff,#49aaff,#1677ff);-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:530px;line-height:1.9;margin:28px 0 35px;font-size:15px}
+.hero-actions{display:flex;gap:22px;flex-wrap:wrap}.hero-note{margin-top:65px;color:#64748b;font-size:12px}
+section{padding:100px 8%}.section-heading{text-align:center;margin-bottom:55px}
+.section-heading h2{font-size:clamp(30px,4vw,46px);letter-spacing:-2px;margin-bottom:15px}
+.section-heading p{color:var(--muted);line-height:1.7}
+.services,.pricing,.contact{background:#080f1e}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:linear-gradient(145deg,#14243e,#091323 70%);border:1px solid #25436b;border-radius:18px;padding:35px 27px;box-shadow:0 15px 35px #0005,inset 0 1px #ffffff15;transition:.3s}
+.card:hover{transform:translateY(-8px);border-color:#288fff;box-shadow:0 22px 45px #006dff22}
+.icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:linear-gradient(145deg,#247fff,#082c71);box-shadow:0 6px 15px #0077ff55;margin-bottom:25px}
+.card h3{font-size:19px;margin-bottom:13px}.card p{color:var(--muted);font-size:13px;line-height:1.8}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
+.project{border-radius:18px;overflow:hidden;background:var(--panel);border:1px solid #233b5b}
+.project-visual{min-height:240px;display:grid;place-items:center;background:radial-gradient(circle at center,#1555a5,#101d34 65%,#091120);padding:25px}
+.mockup{width:85%;padding:18px;border:1px solid #65baff55;border-radius:12px;background:#081324;box-shadow:0 15px 40px #0009}
+.mockup-bar{display:flex;gap:5px;margin-bottom:22px}.mockup-bar i{width:6px;height:6px;border-radius:50%;background:#268cff}
+.mockup-line{height:9px;width:65%;background:#318fff;border-radius:10px;margin:10px 0}.mockup-line.small{width:40%;background:#50637d}
+.mockup-block{height:65px;background:#102e55;border-radius:8px;margin-top:18px}
+.project-info{padding:23px}.project-info h3{margin-bottom:9px}.project-info p{color:var(--muted);font-size:13px}
+.price-card{position:relative}.price{font-size:36px;font-weight:900;margin:22px 0 10px}.price small{font-size:12px;color:var(--muted);font-weight:400}
+.features{list-style:none;margin:25px 0}.features li{color:#c3d1e4;font-size:13px;padding:12px 0;border-bottom:1px solid #ffffff10}
+.features li:before{content:"✓";color:#42aaff;margin-right:10px}
+.popular{border-color:#298bff;box-shadow:0 0 35px #0077ff20}
+.tag{position:absolute;right:20px;top:20px;background:#176eea;padding:7px 12px;border-radius:20px;font-size:10px;font-weight:800}
+.about{text-align:center;background:radial-gradient(ellipse at center,#102d52 0%,#050914 65%)}
+.about p{max-width:670px;margin:20px auto 30px;color:var(--muted);line-height:1.9}
+.stats{display:flex;justify-content:center;gap:70px;flex-wrap:wrap;margin-top:55px}
+.stat strong{display:block;font-size:32px;color:#55aaff}.stat span{font-size:12px;color:var(--muted)}
+.contact-box{max-width:750px;margin:auto;padding:55px 30px;text-align:center;border:1px solid #28548a;border-radius:22px;background:linear-gradient(145deg,#122b4a,#091323);box-shadow:0 20px 60px #0007}
+.contact-box p{color:var(--muted);line-height:1.8;margin:18px auto 28px;max-width:480px}
+footer{padding:35px 8%;border-top:1px solid #ffffff15;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#70819a;font-size:12px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.portfolio-grid{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:75px;left:0;right:0;background:#091323;padding:25px;flex-direction:column}.nav-links.open{display:flex}.menu-btn{display:block}nav>.btn{display:none}.hero{min-height:620px;padding-top:100px}.hero h1{letter-spacing:-2.5px}section{padding:75px 6%}.stats{gap:35px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#" class="logo">DESTIN<span>.</span></a>
+<div class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+<a href="#contact" class="btn">Start a Project ↗</a>
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+</nav>
+<header class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">Independent Digital Studio</div>
+<h1>We create websites<br>that make your<br><span>business stand out.</span></h1>
+<p>Premium website design for ambitious brands. We combine creativity, modern technology and elegant design to turn your ideas into a powerful online presence.</p>
+<div class="hero-actions"><a href="#portfolio" class="btn">Explore Our Work ↗</a><a href="#services" class="btn btn-outline">Discover Services</a></div>
+<div class="hero-note">DESIGN · DEVELOPMENT · DIGITAL EXPERIENCE</div>
+</div></header>
+<section class="services" id="services"><div class="section-heading"><div class="eyebrow">What We Do</div><h2>Digital excellence, delivered.</h2><p>Everything your business needs to stand out online.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">✦</div><h3>Website Design</h3><p>Beautiful, modern and professional websites designed to make your brand unforgettable.</p></div>
+<div class="card"><div class="icon">◈</div><h3>Website Development</h3><p>Responsive and fast websites that work smoothly across mobile, tablet and desktop.</p></div>
+<div class="card"><div class="icon">◎</div><h3>Website Redesign</h3><p>Transform your outdated website into a fresh, premium digital experience.</p></div>
+</div></section>
+<section id="portfolio"><div class="section-heading"><div class="eyebrow">Selected Concepts</div><h2>Designed to make an impact.</h2><p>A glimpse of the digital experiences we can create.</p></div>
+<div class="portfolio-grid">
+<div class="project"><div class="project-visual"><div class="mockup"><div class="mockup-bar"><i></i><i></i><i></i></div><div class="mockup-line"></div><div class="mockup-line small"></div><div class="mockup-block"></div></div></div><div class="project-info"><h3>Luxury Business Website</h3><p>Premium business website concept</p></div></div>
+<div class="project"><div class="project-visual"><div class="mockup"><div class="mockup-bar"><i></i><i></i><i></i></div><div class="mockup-line small"></div><div class="mockup-line"></div><div class="mockup-block"></div></div></div><div class="project-info"><h3>Modern Online Brand</h3><p>Elegant digital brand concept</p></div></div>
+</div></section>
+<section class="pricing" id="pricing"><div class="section-heading"><div class="eyebrow">Our Packages</div><h2>Simple, transparent pricing.</h2><p>Choose the right starting point for your business.</p></div>
+<div class="grid">
+<div class="card price-card"><h3>Starter</h3><div class="price">R750 <small>/ once-off</small></div><p>For individuals and small businesses.</p><ul class="features"><li>One-page website</li><li>Mobile-friendly design</li><li>Contact section</li><li>Basic styling</li></ul><a href="#contact" class="btn btn-outline">Choose Starter</a></div>
+<div class="card price-card popular"><div class="tag">POPULAR</div><h3>Professional</h3><div class="price">R1,500 <small>/ once-off</small></div><p>For growing businesses and brands.</p><ul class="features"><li>Up to 5 pages</li><li>Premium custom design</li><li>Mobile responsive</li><li>WhatsApp integration</li><li>Contact form design</li></ul><a href="#contact" class="btn">Choose Professional</a></div>
+<div class="card price-card"><h3>Premium</h3><div class="price">R3,000 <small>/ once-off</small></div><p>For brands wanting more features.</p><ul class="features"><li>Up to 8 pages</li><li>Advanced visual design</li><li>Custom animations</li><li>WhatsApp integration</li><li>Extra revisions</li></ul><a href="#contact" class="btn btn-outline">Choose Premium</a></div>
+</div></section>
+<section class="about"><div class="eyebrow">The Studio</div><h2>Small studio. Big vision.</h2><p>Destin Digital is built around one idea: every business deserves a professional online presence. We create clean, modern digital experiences that help brands present themselves with confidence.</p><a href="#contact" class="btn">Let's Work Together ↗</a>
+<div class="stats"><div class="stat"><strong>01</strong><span>Creative thinking</span></div><div class="stat"><strong>100%</strong><span>Personal attention</span></div><div class="stat"><strong>24/7</strong><span>Online presence</span></div></div>
+</section>
+<section class="contact" id="contact"><div class="contact-box"><div class="eyebrow">Let's Create Something</div><h2>Ready to elevate your brand?</h2><p>Tell us about your business and the website you have in mind. Let's bring your vision to life.</p>
+<!-- Replace 27YOURNUMBER with your WhatsApp number, e.g. 27821234567 -->
+<a class="btn" href="https://wa.me/27YOURNUMBER?text=Hi%20Destin%2C%20I%20want%20a%20website." target="_blank" rel="noopener">Start a Conversation ↗</a>
+</div></section>
+<footer><a href="#" class="logo">DESTIN<span>.</span></a><p>© 2026 Destin Digital. All rights reserved.</p><p>Designed with vision.</p></footer>
+<script>
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+</script>
+</body>
+</html>
